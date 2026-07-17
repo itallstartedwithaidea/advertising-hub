@@ -5,7 +5,7 @@
 ## Agent Categories
 
 ### Paid Media Division (7 agents)
-Battle-tested agents from [The Agency Enhanced](https://github.com/itallstartedwithaidea/agency-agents-enhanced), backed by production tooling from [googleadsagent.ai](https://googleadsagent.ai).
+Battle-tested agents from [The Agency Enhanced](https://github.com/itallstartedwithaidea/agency-agents), backed by production tooling from [googleadsagent.ai](https://googleadsagent.ai).
 
 ### Platform Specialists (9 agents)
 Deep expertise in a single platform's unique features, API patterns, and optimization strategies.

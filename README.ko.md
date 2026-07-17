@@ -65,7 +65,7 @@ The Advertising Hub는 단일 플랫폼 저장소가 하지 않는 세 가지를
 
 ### Paid Media Division (검증됨)
 
-[The Agency Enhanced](https://github.com/itallstartedwithaidea/agency-agents-enhanced)에서 — [googleadsagent.ai](https://googleadsagent.ai)의 프로덕션 도구를 갖춘 에이전트 7개:
+[The Agency Enhanced](https://github.com/itallstartedwithaidea/agency-agents)에서 — [googleadsagent.ai](https://googleadsagent.ai)의 프로덕션 도구를 갖춘 에이전트 7개:
 
 | 에이전트 | 전문 분야 | 플랫폼 |
 |-------|-----------|-----------|

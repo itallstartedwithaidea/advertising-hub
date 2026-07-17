@@ -65,7 +65,7 @@ The Advertising Hub делает три вещи, которые не делае
 
 ### Paid Media Division (проверено в бою)
 
-Из [The Agency Enhanced](https://github.com/itallstartedwithaidea/agency-agents-enhanced) — 7 агентов с продакшен‑тулингом от [googleadsagent.ai](https://googleadsagent.ai):
+Из [The Agency Enhanced](https://github.com/itallstartedwithaidea/agency-agents) — 7 агентов с продакшен‑тулингом от [googleadsagent.ai](https://googleadsagent.ai):
 
 | Агент | Специализация | Платформы |
 |-------|-----------|-----------|

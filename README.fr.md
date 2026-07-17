@@ -65,7 +65,7 @@ The Advertising Hub fait trois choses qu’aucun dépôt mono-plateforme ne fait
 
 ### Paid Media Division (éprouvée sur le terrain)
 
-Issus de [The Agency Enhanced](https://github.com/itallstartedwithaidea/agency-agents-enhanced) — 7 agents avec des outils de production depuis [googleadsagent.ai](https://googleadsagent.ai) :
+Issus de [The Agency Enhanced](https://github.com/itallstartedwithaidea/agency-agents) — 7 agents avec des outils de production depuis [googleadsagent.ai](https://googleadsagent.ai) :
 
 | Agent | Spécialité | Plateformes |
 |-------|-----------|-----------|

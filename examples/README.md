@@ -11,7 +11,7 @@ Real-world playbooks and workflow examples using the Advertising Hub.
 
 ## From The Agency Enhanced
 
-These examples were carried over from [agency-agents-enhanced](https://github.com/itallstartedwithaidea/agency-agents-enhanced):
+These examples were carried over from [agency-agents](https://github.com/itallstartedwithaidea/agency-agents):
 
 - [Startup MVP Workflow](from-agency-agents/workflow-startup-mvp.md)
 - [Landing Page Workflow](from-agency-agents/workflow-landing-page.md)

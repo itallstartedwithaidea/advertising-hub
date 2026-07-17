@@ -65,7 +65,7 @@ The Advertising Hub doet drie dingen die geen enkel single-platform-repo doet:
 
 ### Paid Media Division (battle-tested)
 
-Van [The Agency Enhanced](https://github.com/itallstartedwithaidea/agency-agents-enhanced) — 7 agents met productietooling van [googleadsagent.ai](https://googleadsagent.ai):
+Van [The Agency Enhanced](https://github.com/itallstartedwithaidea/agency-agents) — 7 agents met productietooling van [googleadsagent.ai](https://googleadsagent.ai):
 
 | Agent | Specialisme | Platforms |
 |-------|-----------|-----------|

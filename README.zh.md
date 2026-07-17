@@ -65,7 +65,7 @@ The Advertising Hub 做了单一平台仓库通常不会做的三件事：
 
 ### Paid Media Division（久经实战）
 
-来自 [The Agency Enhanced](https://github.com/itallstartedwithaidea/agency-agents-enhanced) — 7 个智能体，配套 [googleadsagent.ai](https://googleadsagent.ai) 的生产工具：
+来自 [The Agency Enhanced](https://github.com/itallstartedwithaidea/agency-agents) — 7 个智能体，配套 [googleadsagent.ai](https://googleadsagent.ai) 的生产工具：
 
 | 智能体 | 专长 | 平台 |
 |-------|-----------|-----------|
