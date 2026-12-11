@@ -1,7 +1,7 @@
 # Spotify Ads
 
 **Category:** audio
-**Platform Module:** [`platforms/spotify-ads/`](../../platforms/spotify-ads/)
+**Platform Module:** [`platforms/spotify-ads/`](https://github.com/itallstartedwithaidea/advertising-hub/tree/main/platforms/spotify-ads)
 
 ## Highlights
 
@@ -11,14 +11,13 @@ Audio and podcast advertising. Streaming intelligence targeting.
 
 | Resource | Link |
 |----------|------|
-| Platform Module | [`platforms/spotify-ads/`](../../platforms/spotify-ads/) |
-| PLATFORM.yaml | [`platforms/spotify-ads/PLATFORM.yaml`](../../platforms/spotify-ads/PLATFORM.yaml) |
-| Agents | [`platforms/spotify-ads/agents/`](../../platforms/spotify-ads/agents/) |
-| Patterns | [`platforms/spotify-ads/patterns/`](../../platforms/spotify-ads/patterns/) |
+| Platform Module | [`platforms/spotify-ads/`](https://github.com/itallstartedwithaidea/advertising-hub/tree/main/platforms/spotify-ads) |
+| PLATFORM.yaml | [`platforms/spotify-ads/PLATFORM.yaml`](https://github.com/itallstartedwithaidea/advertising-hub/blob/main/platforms/spotify-ads/PLATFORM.yaml) |
+| Agent | [`spotify-audio-specialist`](https://github.com/itallstartedwithaidea/advertising-hub/blob/main/agents/platform-specific/spotify-audio-specialist.md) |
 
 ## API Overview
 
-See [`platforms/spotify-ads/PLATFORM.yaml`](../../platforms/spotify-ads/PLATFORM.yaml) for API details including:
+See [`platforms/spotify-ads/PLATFORM.yaml`](https://github.com/itallstartedwithaidea/advertising-hub/blob/main/platforms/spotify-ads/PLATFORM.yaml) for API details including:
 - Base URL and current version
 - Authentication type and endpoints
 - Rate limits
@@ -26,11 +25,4 @@ See [`platforms/spotify-ads/PLATFORM.yaml`](../../platforms/spotify-ads/PLATFORM
 
 ## Agents for This Platform
 
-See [`agents/`](../../agents/) for specialists that cover this platform.
-
-## Patterns
-
-See [`platforms/spotify-ads/patterns/`](../../platforms/spotify-ads/patterns/) for practitioner-written guides on:
-- Authentication setup and gotchas
-- Common API patterns
-- Platform-specific optimization strategies
+See [`agents/`](https://github.com/itallstartedwithaidea/advertising-hub/tree/main/agents) for specialists that cover this platform.

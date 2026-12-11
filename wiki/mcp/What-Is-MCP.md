@@ -17,6 +17,6 @@ MCP servers expose tools via a JSON-RPC interface. AI clients (Claude Desktop, C
 
 ## Learn More
 
-- [MCP Specification](https://spec.modelcontextprotocol.io/)
-- [MCP Development Guide](../MCP-Development-Guide.md)
-- [MCP Server Templates](../../mcp-servers/templates/)
+- [MCP Specification](https://modelcontextprotocol.io/specification/)
+- [MCP Development Guide](https://github.com/itallstartedwithaidea/advertising-hub/wiki/MCP-Development-Guide)
+- [MCP Server Templates](https://github.com/itallstartedwithaidea/advertising-hub/tree/main/mcp-servers/templates)

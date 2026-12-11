@@ -8,10 +8,10 @@ Agents are markdown files that give AI tools (Claude, Cursor, Gemini) a speciali
 
 | Category | Count | Description |
 |----------|-------|-------------|
-| [Paid Media Division](agents/Paid-Media-Division.md) | 7 | Battle-tested from The Agency Enhanced |
-| [Platform Specialists](agents/Platform-Specialists.md) | 9 | One expert per platform |
-| [Cross-Platform Agents](agents/Cross-Platform-Agents.md) | 5 | Multi-platform coordination |
-| [Orchestrator](agents/Buddy.md) | 1 | Buddy — routes and coordinates |
+| [Paid Media Division](https://github.com/itallstartedwithaidea/advertising-hub/wiki/Paid-Media-Division) | 7 | Battle-tested from The Agency Enhanced |
+| [Platform Specialists](https://github.com/itallstartedwithaidea/advertising-hub/wiki/Platform-Specialists) | 9 | One expert per platform |
+| [Cross-Platform Agents](https://github.com/itallstartedwithaidea/advertising-hub/wiki/Cross-Platform-Agents) | 5 | Multi-platform coordination |
+| [Orchestrator](https://github.com/itallstartedwithaidea/advertising-hub/wiki/Buddy) | 1 | Buddy — routes and coordinates |
 
 ## Using Agents
 

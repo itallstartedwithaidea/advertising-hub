@@ -31,7 +31,7 @@ def upload_audience(name: str, emails_file: str, ad_account_id: str, access_toke
     headers = {
         "Authorization": f"Bearer {access_token}",
         "Content-Type": "application/json",
-        "LinkedIn-Version": "202401",
+        "LinkedIn-Version": "202611",
         "X-Restli-Protocol-Version": "2.0.0",
     }
 

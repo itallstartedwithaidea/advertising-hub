@@ -1,7 +1,7 @@
 # AdRoll
 
 **Category:** retargeting
-**Platform Module:** [`platforms/adroll/`](../../platforms/adroll/)
+**Platform Module:** [`platforms/adroll/`](https://github.com/itallstartedwithaidea/advertising-hub/tree/main/platforms/adroll)
 
 ## Highlights
 
@@ -11,14 +11,13 @@ SMB-focused cross-channel retargeting and brand awareness.
 
 | Resource | Link |
 |----------|------|
-| Platform Module | [`platforms/adroll/`](../../platforms/adroll/) |
-| PLATFORM.yaml | [`platforms/adroll/PLATFORM.yaml`](../../platforms/adroll/PLATFORM.yaml) |
-| Agents | [`platforms/adroll/agents/`](../../platforms/adroll/agents/) |
-| Patterns | [`platforms/adroll/patterns/`](../../platforms/adroll/patterns/) |
+| Platform Module | [`platforms/adroll/`](https://github.com/itallstartedwithaidea/advertising-hub/tree/main/platforms/adroll) |
+| PLATFORM.yaml | [`platforms/adroll/PLATFORM.yaml`](https://github.com/itallstartedwithaidea/advertising-hub/blob/main/platforms/adroll/PLATFORM.yaml) |
+| Agents | [`agents/`](https://github.com/itallstartedwithaidea/advertising-hub/tree/main/agents) |
 
 ## API Overview
 
-See [`platforms/adroll/PLATFORM.yaml`](../../platforms/adroll/PLATFORM.yaml) for API details including:
+See [`platforms/adroll/PLATFORM.yaml`](https://github.com/itallstartedwithaidea/advertising-hub/blob/main/platforms/adroll/PLATFORM.yaml) for API details including:
 - Base URL and current version
 - Authentication type and endpoints
 - Rate limits
@@ -26,11 +25,4 @@ See [`platforms/adroll/PLATFORM.yaml`](../../platforms/adroll/PLATFORM.yaml) for
 
 ## Agents for This Platform
 
-See [`agents/`](../../agents/) for specialists that cover this platform.
-
-## Patterns
-
-See [`platforms/adroll/patterns/`](../../platforms/adroll/patterns/) for practitioner-written guides on:
-- Authentication setup and gotchas
-- Common API patterns
-- Platform-specific optimization strategies
+See [`agents/`](https://github.com/itallstartedwithaidea/advertising-hub/tree/main/agents) for specialists that cover this platform.

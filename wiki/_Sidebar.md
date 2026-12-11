@@ -27,15 +27,15 @@
 - [[Building Custom Agents]]
 
 ### 🔌 MCP Servers
-- [[Google Ads MCP]] ✅
+- [Google Ads MCP](https://github.com/itallstartedwithaidea/google-ads-mcp) ✅
 - [[MCP Development Guide]]
-- [[MCP Tool Patterns]]
-- [[MCP Registry]]
+- [MCP Tool Patterns](https://github.com/itallstartedwithaidea/advertising-hub/blob/main/mcp-servers/SPEC.md)
+- [MCP Registry](https://github.com/itallstartedwithaidea/advertising-hub/blob/main/mcp-servers/registry.yaml)
 
 ### 🔧 Tools
-- [[Google Ads API Agent]]
-- [[Google Ads Gemini Extension]]
-- [[Creative Asset Validator]]
+- [Google Ads API Agent](https://github.com/itallstartedwithaidea/google-ads-api-agent)
+- [Google Ads Gemini Extension](https://github.com/itallstartedwithaidea/google-ads-gemini-extension)
+- [Creative Asset Validator](https://github.com/itallstartedwithaidea/creative-asset-validator)
 
 ### 🔗 Cross-Platform
 - [[Authentication Patterns]]
@@ -52,8 +52,8 @@
 - [[MCP-Powered Workflow]]
 
 ### 🛠️ Integrations
-- [[Claude Code]] · [[Cursor]] · [[Gemini CLI]]
-- [[Windsurf]] · [[Aider]] · [[OpenCode]]
+- [Claude Code](https://github.com/itallstartedwithaidea/advertising-hub/tree/main/integrations/claude-code) · [Cursor](https://github.com/itallstartedwithaidea/advertising-hub/tree/main/integrations/cursor) · [Gemini CLI](https://github.com/itallstartedwithaidea/advertising-hub/tree/main/integrations/gemini-cli)
+- [Windsurf](https://github.com/itallstartedwithaidea/advertising-hub/tree/main/integrations/windsurf) · [Aider](https://github.com/itallstartedwithaidea/advertising-hub/tree/main/integrations/aider) · [OpenCode](https://github.com/itallstartedwithaidea/advertising-hub/tree/main/integrations/opencode)
 
 ### 🌐 Properties
 - [itallstartedwithaidea.com](https://www.itallstartedwithaidea.com)

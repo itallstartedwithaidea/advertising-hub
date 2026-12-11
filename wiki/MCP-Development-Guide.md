@@ -19,9 +19,9 @@ An MCP server wraps all of this into tools that AI can call naturally.
 
 ## Getting Started
 
-1. **Choose a platform** — Check [mcp-servers/registry.yaml](../mcp-servers/registry.yaml) for what's available
-2. **Start from a template** — [Python template](../mcp-servers/templates/python-mcp-template/) or [Node template](../mcp-servers/templates/node-mcp-template/)
-3. **Implement the standard tools** — See [SPEC.md](../mcp-servers/SPEC.md)
+1. **Choose a platform** — Check [mcp-servers/registry.yaml](https://github.com/itallstartedwithaidea/advertising-hub/blob/main/mcp-servers/registry.yaml) for what's available
+2. **Start from a template** — [Python template](https://github.com/itallstartedwithaidea/advertising-hub/tree/main/mcp-servers/templates/python-mcp-template) or [Node template](https://github.com/itallstartedwithaidea/advertising-hub/tree/main/mcp-servers/templates/node-mcp-template)
+3. **Implement the standard tools** — See [SPEC.md](https://github.com/itallstartedwithaidea/advertising-hub/blob/main/mcp-servers/SPEC.md)
 4. **Use core/ for auth** — `core/auth/<platform>.py` handles credentials
 5. **Test with Claude Code** — Add to your `claude_desktop_config.json`
 6. **Submit a PR** — Add to the registry and share with the community
@@ -36,7 +36,7 @@ Every advertising MCP server should implement at minimum:
 - `list_audiences` — Available audience segments
 - `get_budget` — Budget and pacing status
 
-See [SPEC.md](../mcp-servers/SPEC.md) for full specifications.
+See [SPEC.md](https://github.com/itallstartedwithaidea/advertising-hub/blob/main/mcp-servers/SPEC.md) for full specifications.
 
 ## Reference Implementation
 

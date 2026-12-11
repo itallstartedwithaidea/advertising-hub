@@ -47,8 +47,8 @@ token = google.authenticate()
 
 ## For Tool Builders: Build an MCP Server
 
-1. Browse [mcp-servers/](../mcp-servers/) — pick a platform
-2. Start with a [template](../mcp-servers/templates/)
+1. Browse [mcp-servers/](https://github.com/itallstartedwithaidea/advertising-hub/tree/main/mcp-servers) — pick a platform
+2. Start with a [template](https://github.com/itallstartedwithaidea/advertising-hub/tree/main/mcp-servers/templates)
 3. Follow the [[MCP Development Guide]]
 4. Use `core/auth/` for authentication
 5. Submit a PR

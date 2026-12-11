@@ -11,7 +11,7 @@
 
 ## Official Upstream Repos
 
-- [linkedin/marketing-api-quickstart](https://github.com/linkedin/marketing-api-quickstart)
+- [linkedin-developers/linkedin-api-python-client](https://github.com/linkedin-developers/linkedin-api-python-client)
 
 ## Agents
 

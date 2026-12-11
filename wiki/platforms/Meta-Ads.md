@@ -1,7 +1,7 @@
 # Meta Ads
 
 **Category:** social
-**Platform Module:** [`platforms/meta-ads/`](../../platforms/meta-ads/)
+**Platform Module:** [`platforms/meta-ads/`](https://github.com/itallstartedwithaidea/advertising-hub/tree/main/platforms/meta-ads)
 
 ## Highlights
 
@@ -11,14 +11,14 @@ Business SDKs in 5 languages. CAPI deduplication patterns documented.
 
 | Resource | Link |
 |----------|------|
-| Platform Module | [`platforms/meta-ads/`](../../platforms/meta-ads/) |
-| PLATFORM.yaml | [`platforms/meta-ads/PLATFORM.yaml`](../../platforms/meta-ads/PLATFORM.yaml) |
-| Agents | [`platforms/meta-ads/agents/`](../../platforms/meta-ads/agents/) |
-| Patterns | [`platforms/meta-ads/patterns/`](../../platforms/meta-ads/patterns/) |
+| Platform Module | [`platforms/meta-ads/`](https://github.com/itallstartedwithaidea/advertising-hub/tree/main/platforms/meta-ads) |
+| PLATFORM.yaml | [`platforms/meta-ads/PLATFORM.yaml`](https://github.com/itallstartedwithaidea/advertising-hub/blob/main/platforms/meta-ads/PLATFORM.yaml) |
+| Agents | [`agents/`](https://github.com/itallstartedwithaidea/advertising-hub/tree/main/agents) |
+| Patterns | [`platforms/meta-ads/patterns/`](https://github.com/itallstartedwithaidea/advertising-hub/tree/main/platforms/meta-ads/patterns) |
 
 ## API Overview
 
-See [`platforms/meta-ads/PLATFORM.yaml`](../../platforms/meta-ads/PLATFORM.yaml) for API details including:
+See [`platforms/meta-ads/PLATFORM.yaml`](https://github.com/itallstartedwithaidea/advertising-hub/blob/main/platforms/meta-ads/PLATFORM.yaml) for API details including:
 - Base URL and current version
 - Authentication type and endpoints
 - Rate limits
@@ -26,11 +26,11 @@ See [`platforms/meta-ads/PLATFORM.yaml`](../../platforms/meta-ads/PLATFORM.yaml)
 
 ## Agents for This Platform
 
-See [`agents/`](../../agents/) for specialists that cover this platform.
+See [`agents/`](https://github.com/itallstartedwithaidea/advertising-hub/tree/main/agents) for specialists that cover this platform.
 
 ## Patterns
 
-See [`platforms/meta-ads/patterns/`](../../platforms/meta-ads/patterns/) for practitioner-written guides on:
+See [`platforms/meta-ads/patterns/`](https://github.com/itallstartedwithaidea/advertising-hub/tree/main/platforms/meta-ads/patterns) for practitioner-written guides on:
 - Authentication setup and gotchas
 - Common API patterns
 - Platform-specific optimization strategies

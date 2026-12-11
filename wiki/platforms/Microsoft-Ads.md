@@ -1,7 +1,7 @@
 # Microsoft Ads
 
 **Category:** search
-**Platform Module:** [`platforms/microsoft-ads/`](../../platforms/microsoft-ads/)
+**Platform Module:** [`platforms/microsoft-ads/`](https://github.com/itallstartedwithaidea/advertising-hub/tree/main/platforms/microsoft-ads)
 
 ## Highlights
 
@@ -11,14 +11,13 @@ Import-from-Google workflow. UET tag. LinkedIn profile targeting in search.
 
 | Resource | Link |
 |----------|------|
-| Platform Module | [`platforms/microsoft-ads/`](../../platforms/microsoft-ads/) |
-| PLATFORM.yaml | [`platforms/microsoft-ads/PLATFORM.yaml`](../../platforms/microsoft-ads/PLATFORM.yaml) |
-| Agents | [`platforms/microsoft-ads/agents/`](../../platforms/microsoft-ads/agents/) |
-| Patterns | [`platforms/microsoft-ads/patterns/`](../../platforms/microsoft-ads/patterns/) |
+| Platform Module | [`platforms/microsoft-ads/`](https://github.com/itallstartedwithaidea/advertising-hub/tree/main/platforms/microsoft-ads) |
+| PLATFORM.yaml | [`platforms/microsoft-ads/PLATFORM.yaml`](https://github.com/itallstartedwithaidea/advertising-hub/blob/main/platforms/microsoft-ads/PLATFORM.yaml) |
+| Agent | [`microsoft-ppc-specialist`](https://github.com/itallstartedwithaidea/advertising-hub/blob/main/agents/platform-specific/microsoft-ppc-specialist.md) |
 
 ## API Overview
 
-See [`platforms/microsoft-ads/PLATFORM.yaml`](../../platforms/microsoft-ads/PLATFORM.yaml) for API details including:
+See [`platforms/microsoft-ads/PLATFORM.yaml`](https://github.com/itallstartedwithaidea/advertising-hub/blob/main/platforms/microsoft-ads/PLATFORM.yaml) for API details including:
 - Base URL and current version
 - Authentication type and endpoints
 - Rate limits
@@ -26,11 +25,4 @@ See [`platforms/microsoft-ads/PLATFORM.yaml`](../../platforms/microsoft-ads/PLAT
 
 ## Agents for This Platform
 
-See [`agents/`](../../agents/) for specialists that cover this platform.
-
-## Patterns
-
-See [`platforms/microsoft-ads/patterns/`](../../platforms/microsoft-ads/patterns/) for practitioner-written guides on:
-- Authentication setup and gotchas
-- Common API patterns
-- Platform-specific optimization strategies
+See [`agents/`](https://github.com/itallstartedwithaidea/advertising-hub/tree/main/agents) for specialists that cover this platform.

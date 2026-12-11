@@ -9,59 +9,38 @@ jobs:
     runs-on: ubuntu-latest
     permissions:
       issues: write
-      contents: write
+      contents: read
     steps:
-      - uses: actions/checkout@v4
-
-      - name: Check for new releases on our repos
+      - name: Open an issue for releases from the last day
         env:
           GH_TOKEN: ${{ github.token }}
+          GH_REPO: ${{ github.repository }}
         run: |
-          VERSIONS_FILE=".github/tracked-versions.json"
-          if [ ! -f "$VERSIONS_FILE" ]; then
-            echo '{}' > "$VERSIONS_FILE"
-          fi
-
           OUR_REPOS=(
             "itallstartedwithaidea/google-ads-mcp"
             "itallstartedwithaidea/google-ads-api-agent"
             "itallstartedwithaidea/google-ads-gemini-extension"
             "itallstartedwithaidea/creative-asset-validator"
           )
-
+          SINCE=$(date -u -d '24 hours ago' +%Y-%m-%dT%H:%M:%SZ)
           UPDATES=""
 
           for repo in "${OUR_REPOS[@]}"; do
-            LATEST=$(curl -s -H "Authorization: Bearer $GH_TOKEN" \
-              "https://api.github.com/repos/$repo/releases/latest" | jq -r '.tag_name // "none"' 2>/dev/null || echo "none")
-
-            LATEST_SHA=$(curl -s -H "Authorization: Bearer $GH_TOKEN" \
-              "https://api.github.com/repos/$repo/commits?per_page=1" | jq -r 'if type == "array" then .[0].sha // "unknown" else "unknown" end' 2>/dev/null || echo "unknown")
-
-            KNOWN_SHA=$(jq -r --arg repo "$repo" '.[$repo].sha // ""' "$VERSIONS_FILE" 2>/dev/null || echo "")
-
-            if [ "$LATEST_SHA" != "unknown" ] && [ "$LATEST_SHA" != "$KNOWN_SHA" ] && [ -n "$KNOWN_SHA" ]; then
-              UPDATES="$UPDATES\n- **$repo**: New commits (release: $LATEST)"
+            NEW=$(gh api "repos/$repo/releases?per_page=10" \
+              --jq ".[] | select(.draft | not) | select(.published_at >= \"$SINCE\") | \"- [$repo \(.tag_name)](\(.html_url))\"")
+            if [ -n "$NEW" ]; then
+              UPDATES+="$NEW"$'\n'
             fi
-
-            jq --arg repo "$repo" --arg sha "$LATEST_SHA" --arg tag "$LATEST" \
-              '.[$repo] = {"sha": $sha, "tag": $tag}' "$VERSIONS_FILE" > tmp.json && mv tmp.json "$VERSIONS_FILE"
           done
 
-          if [ -n "$UPDATES" ]; then
-            echo -e "Updates found:\n$UPDATES"
-            gh issue create \
-              --title "Repos updated — $(date +%Y-%m-%d)" \
-              --body "$(echo -e "## Our Repos Updated\n$UPDATES\n\n*Auto-generated.*")" \
-              --label "repo-sync" || true
-          else
-            echo "No updates found."
+          if [ -z "$UPDATES" ]; then
+            echo "No new releases since $SINCE."
+            exit 0
           fi
 
-          git config user.name "github-actions[bot]"
-          git config user.email "github-actions[bot]@users.noreply.github.com"
-          git add "$VERSIONS_FILE"
-          if ! git diff --cached --quiet; then
-            git commit -m "chore: update tracked versions"
-            git push
-          fi
+          echo "$UPDATES"
+          gh label create "repo-sync" --color "0e8a16" --description "New releases in our repos" 2>/dev/null || true
+          gh issue create \
+            --title "Repos released — $(date +%Y-%m-%d)" \
+            --body "$(printf '## New releases\n\n%s\nUpdate VERSIONS.md if needed.\n\n*Opened by watch-our-repos.yml.*' "$UPDATES")" \
+            --label "repo-sync"

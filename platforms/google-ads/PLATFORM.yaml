@@ -5,7 +5,7 @@ status: active
 
 api:
   base_url: https://googleads.googleapis.com
-  current_version: v18
+  current_version: v26
   auth_type: oauth2
   auth_url: https://accounts.google.com/o/oauth2/auth
   token_url: https://oauth2.googleapis.com/token

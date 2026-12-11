@@ -1,7 +1,7 @@
 # The Trade Desk
 
 **Category:** programmatic
-**Platform Module:** [`platforms/thetradedesk/`](../../platforms/thetradedesk/)
+**Platform Module:** [`platforms/thetradedesk/`](https://github.com/itallstartedwithaidea/advertising-hub/tree/main/platforms/thetradedesk)
 
 ## Highlights
 
@@ -11,14 +11,13 @@ Open internet DSP. Kokai AI bidding. UID2 identity. CTV.
 
 | Resource | Link |
 |----------|------|
-| Platform Module | [`platforms/thetradedesk/`](../../platforms/thetradedesk/) |
-| PLATFORM.yaml | [`platforms/thetradedesk/PLATFORM.yaml`](../../platforms/thetradedesk/PLATFORM.yaml) |
-| Agents | [`platforms/thetradedesk/agents/`](../../platforms/thetradedesk/agents/) |
-| Patterns | [`platforms/thetradedesk/patterns/`](../../platforms/thetradedesk/patterns/) |
+| Platform Module | [`platforms/thetradedesk/`](https://github.com/itallstartedwithaidea/advertising-hub/tree/main/platforms/thetradedesk) |
+| PLATFORM.yaml | [`platforms/thetradedesk/PLATFORM.yaml`](https://github.com/itallstartedwithaidea/advertising-hub/blob/main/platforms/thetradedesk/PLATFORM.yaml) |
+| Agent | [`ttd-programmatic-buyer`](https://github.com/itallstartedwithaidea/advertising-hub/blob/main/agents/platform-specific/ttd-programmatic-buyer.md) |
 
 ## API Overview
 
-See [`platforms/thetradedesk/PLATFORM.yaml`](../../platforms/thetradedesk/PLATFORM.yaml) for API details including:
+See [`platforms/thetradedesk/PLATFORM.yaml`](https://github.com/itallstartedwithaidea/advertising-hub/blob/main/platforms/thetradedesk/PLATFORM.yaml) for API details including:
 - Base URL and current version
 - Authentication type and endpoints
 - Rate limits
@@ -26,11 +25,4 @@ See [`platforms/thetradedesk/PLATFORM.yaml`](../../platforms/thetradedesk/PLATFO
 
 ## Agents for This Platform
 
-See [`agents/`](../../agents/) for specialists that cover this platform.
-
-## Patterns
-
-See [`platforms/thetradedesk/patterns/`](../../platforms/thetradedesk/patterns/) for practitioner-written guides on:
-- Authentication setup and gotchas
-- Common API patterns
-- Platform-specific optimization strategies
+See [`agents/`](https://github.com/itallstartedwithaidea/advertising-hub/tree/main/agents) for specialists that cover this platform.
