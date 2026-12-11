@@ -1,7 +1,7 @@
 # LinkedIn Ads
 
 **Category:** social
-**Platform Module:** [`platforms/linkedin-ads/`](../../platforms/linkedin-ads/)
+**Platform Module:** [`platforms/linkedin-ads/`](https://github.com/itallstartedwithaidea/advertising-hub/tree/main/platforms/linkedin-ads)
 
 ## Highlights
 
@@ -11,14 +11,13 @@ B2B targeting by job title, company, seniority. CAPI for offline conversions.
 
 | Resource | Link |
 |----------|------|
-| Platform Module | [`platforms/linkedin-ads/`](../../platforms/linkedin-ads/) |
-| PLATFORM.yaml | [`platforms/linkedin-ads/PLATFORM.yaml`](../../platforms/linkedin-ads/PLATFORM.yaml) |
-| Agents | [`platforms/linkedin-ads/agents/`](../../platforms/linkedin-ads/agents/) |
-| Patterns | [`platforms/linkedin-ads/patterns/`](../../platforms/linkedin-ads/patterns/) |
+| Platform Module | [`platforms/linkedin-ads/`](https://github.com/itallstartedwithaidea/advertising-hub/tree/main/platforms/linkedin-ads) |
+| PLATFORM.yaml | [`platforms/linkedin-ads/PLATFORM.yaml`](https://github.com/itallstartedwithaidea/advertising-hub/blob/main/platforms/linkedin-ads/PLATFORM.yaml) |
+| Agent | [`linkedin-b2b-strategist`](https://github.com/itallstartedwithaidea/advertising-hub/blob/main/agents/platform-specific/linkedin-b2b-strategist.md) |
 
 ## API Overview
 
-See [`platforms/linkedin-ads/PLATFORM.yaml`](../../platforms/linkedin-ads/PLATFORM.yaml) for API details including:
+See [`platforms/linkedin-ads/PLATFORM.yaml`](https://github.com/itallstartedwithaidea/advertising-hub/blob/main/platforms/linkedin-ads/PLATFORM.yaml) for API details including:
 - Base URL and current version
 - Authentication type and endpoints
 - Rate limits
@@ -26,11 +25,4 @@ See [`platforms/linkedin-ads/PLATFORM.yaml`](../../platforms/linkedin-ads/PLATFO
 
 ## Agents for This Platform
 
-See [`agents/`](../../agents/) for specialists that cover this platform.
-
-## Patterns
-
-See [`platforms/linkedin-ads/patterns/`](../../platforms/linkedin-ads/patterns/) for practitioner-written guides on:
-- Authentication setup and gotchas
-- Common API patterns
-- Platform-specific optimization strategies
+See [`agents/`](https://github.com/itallstartedwithaidea/advertising-hub/tree/main/agents) for specialists that cover this platform.

@@ -9,7 +9,7 @@
 | Platform Login | [ads.google.com](https://ads.google.com) |
 | API Documentation | [developers.google.com](https://developers.google.com/google-ads/api/docs/start) |
 | Cloud Console | [console.cloud.google.com](https://console.cloud.google.com) |
-| API Version | v18 |
+| API Version | v26 |
 | Auth Type | OAuth2 |
 
 ## Our Tools (Live)
@@ -23,7 +23,7 @@
 | Repo | Language | Purpose |
 |------|----------|---------|
 | [googleads/google-ads-python](https://github.com/googleads/google-ads-python) | Python | Primary client library |
-| [googleads/google-ads-node](https://github.com/googleads/google-ads-node) | Node.js | JavaScript/TypeScript client |
+| [Opteo/google-ads-api](https://github.com/Opteo/google-ads-api) | Node.js | JavaScript/TypeScript client (community; Google has no official one) |
 | [googleads/google-ads-dotnet](https://github.com/googleads/google-ads-dotnet) | C# | .NET client |
 | [googleads/google-ads-java](https://github.com/googleads/google-ads-java) | Java | Java client |
 | [googleads/google-ads-php](https://github.com/googleads/google-ads-php) | PHP | PHP client |
@@ -34,10 +34,10 @@
 
 ## Agents
 
-- [PPC Campaign Strategist](agents/ppc-strategist.md) — Account architecture, bidding, budgets
-- [Search Query Analyst](agents/search-query-analyst.md) — Search term mining, negative keywords
-- [Paid Media Auditor](agents/auditor.md) — 200+ point account audits
-- [Ad Creative Strategist](agents/creative-strategist.md) — RSA copy, PMax assets
+- [PPC Campaign Strategist](../../agents/paid-media/ppc-strategist.md) — Account architecture, bidding, budgets
+- [Search Query Analyst](../../agents/paid-media/search-query-analyst.md) — Search term mining, negative keywords
+- [Paid Media Auditor](../../agents/paid-media/auditor.md) — 200+ point account audits
+- [Ad Creative Strategist](../../agents/paid-media/creative-strategist.md) — RSA copy, PMax assets
 
 ## Patterns
 

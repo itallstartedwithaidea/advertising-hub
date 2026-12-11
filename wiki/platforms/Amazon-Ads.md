@@ -1,7 +1,7 @@
 # Amazon Ads
 
 **Category:** commerce
-**Platform Module:** [`platforms/amazon-ads/`](../../platforms/amazon-ads/)
+**Platform Module:** [`platforms/amazon-ads/`](https://github.com/itallstartedwithaidea/advertising-hub/tree/main/platforms/amazon-ads)
 
 ## Highlights
 
@@ -11,14 +11,13 @@ Sponsored Products/Brands/Display plus DSP. ACOS/TACOS optimization.
 
 | Resource | Link |
 |----------|------|
-| Platform Module | [`platforms/amazon-ads/`](../../platforms/amazon-ads/) |
-| PLATFORM.yaml | [`platforms/amazon-ads/PLATFORM.yaml`](../../platforms/amazon-ads/PLATFORM.yaml) |
-| Agents | [`platforms/amazon-ads/agents/`](../../platforms/amazon-ads/agents/) |
-| Patterns | [`platforms/amazon-ads/patterns/`](../../platforms/amazon-ads/patterns/) |
+| Platform Module | [`platforms/amazon-ads/`](https://github.com/itallstartedwithaidea/advertising-hub/tree/main/platforms/amazon-ads) |
+| PLATFORM.yaml | [`platforms/amazon-ads/PLATFORM.yaml`](https://github.com/itallstartedwithaidea/advertising-hub/blob/main/platforms/amazon-ads/PLATFORM.yaml) |
+| Agent | [`amazon-ads-specialist`](https://github.com/itallstartedwithaidea/advertising-hub/blob/main/agents/platform-specific/amazon-ads-specialist.md) |
 
 ## API Overview
 
-See [`platforms/amazon-ads/PLATFORM.yaml`](../../platforms/amazon-ads/PLATFORM.yaml) for API details including:
+See [`platforms/amazon-ads/PLATFORM.yaml`](https://github.com/itallstartedwithaidea/advertising-hub/blob/main/platforms/amazon-ads/PLATFORM.yaml) for API details including:
 - Base URL and current version
 - Authentication type and endpoints
 - Rate limits
@@ -26,11 +25,4 @@ See [`platforms/amazon-ads/PLATFORM.yaml`](../../platforms/amazon-ads/PLATFORM.y
 
 ## Agents for This Platform
 
-See [`agents/`](../../agents/) for specialists that cover this platform.
-
-## Patterns
-
-See [`platforms/amazon-ads/patterns/`](../../platforms/amazon-ads/patterns/) for practitioner-written guides on:
-- Authentication setup and gotchas
-- Common API patterns
-- Platform-specific optimization strategies
+See [`agents/`](https://github.com/itallstartedwithaidea/advertising-hub/tree/main/agents) for specialists that cover this platform.

@@ -1,7 +1,7 @@
 # Quora Ads
 
 **Category:** social
-**Platform Module:** [`platforms/quora-ads/`](../../platforms/quora-ads/)
+**Platform Module:** [`platforms/quora-ads/`](https://github.com/itallstartedwithaidea/advertising-hub/tree/main/platforms/quora-ads)
 
 ## Highlights
 
@@ -11,14 +11,13 @@ Intent-based advertising on Q and A content.
 
 | Resource | Link |
 |----------|------|
-| Platform Module | [`platforms/quora-ads/`](../../platforms/quora-ads/) |
-| PLATFORM.yaml | [`platforms/quora-ads/PLATFORM.yaml`](../../platforms/quora-ads/PLATFORM.yaml) |
-| Agents | [`platforms/quora-ads/agents/`](../../platforms/quora-ads/agents/) |
-| Patterns | [`platforms/quora-ads/patterns/`](../../platforms/quora-ads/patterns/) |
+| Platform Module | [`platforms/quora-ads/`](https://github.com/itallstartedwithaidea/advertising-hub/tree/main/platforms/quora-ads) |
+| PLATFORM.yaml | [`platforms/quora-ads/PLATFORM.yaml`](https://github.com/itallstartedwithaidea/advertising-hub/blob/main/platforms/quora-ads/PLATFORM.yaml) |
+| Agents | [`agents/`](https://github.com/itallstartedwithaidea/advertising-hub/tree/main/agents) |
 
 ## API Overview
 
-See [`platforms/quora-ads/PLATFORM.yaml`](../../platforms/quora-ads/PLATFORM.yaml) for API details including:
+See [`platforms/quora-ads/PLATFORM.yaml`](https://github.com/itallstartedwithaidea/advertising-hub/blob/main/platforms/quora-ads/PLATFORM.yaml) for API details including:
 - Base URL and current version
 - Authentication type and endpoints
 - Rate limits
@@ -26,11 +25,4 @@ See [`platforms/quora-ads/PLATFORM.yaml`](../../platforms/quora-ads/PLATFORM.yam
 
 ## Agents for This Platform
 
-See [`agents/`](../../agents/) for specialists that cover this platform.
-
-## Patterns
-
-See [`platforms/quora-ads/patterns/`](../../platforms/quora-ads/patterns/) for practitioner-written guides on:
-- Authentication setup and gotchas
-- Common API patterns
-- Platform-specific optimization strategies
+See [`agents/`](https://github.com/itallstartedwithaidea/advertising-hub/tree/main/agents) for specialists that cover this platform.

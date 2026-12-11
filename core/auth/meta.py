@@ -14,7 +14,7 @@ class MetaAdsAuth(BaseAuth):
     access_token: str = ""
     app_id: str = ""
     app_secret: str = ""
-    api_version: str = "v21.0"
+    api_version: str = "v27.0"
     GRAPH_URL: str = "https://graph.facebook.com"
 
     def authenticate(self) -> AuthToken:

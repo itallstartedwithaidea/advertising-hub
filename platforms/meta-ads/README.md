@@ -9,7 +9,7 @@
 | Business Manager | [business.facebook.com](https://business.facebook.com) |
 | API Documentation | [developers.facebook.com](https://developers.facebook.com/docs/marketing-apis) |
 | Developer Apps | [developers.facebook.com/apps](https://developers.facebook.com/apps) |
-| API Version | v21.0 |
+| API Version | v27.0 |
 | Auth Type | OAuth2 / System User Token |
 
 ## Official Upstream Repos
@@ -26,8 +26,8 @@
 
 ## Agents
 
-- [Paid Social Strategist](agents/paid-social-strategist.md)
-- [Creative Strategist (Meta)](agents/creative-strategist-meta.md)
+- [Paid Social Strategist](../../agents/paid-media/paid-social-strategist.md)
+- [Ad Creative Strategist](../../agents/paid-media/creative-strategist.md)
 
 ## Patterns
 

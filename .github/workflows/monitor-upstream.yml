@@ -29,8 +29,8 @@ jobs:
 
           declare -A REPOS=(
             ["googleads/google-ads-python"]="Google Ads Python SDK"
-            ["facebook/facebook-python-business-sdk"]="Meta Business Python SDK"
-            ["facebook/facebook-nodejs-business-sdk"]="Meta Business Node SDK"
+            ["meta/facebook-python-business-sdk"]="Meta Business Python SDK"
+            ["meta/facebook-nodejs-business-sdk"]="Meta Business Node SDK"
             ["BingAds/BingAds-Python-SDK"]="Microsoft Ads Python SDK"
             ["pinterest/pinterest-python-sdk"]="Pinterest Python SDK"
             ["pinterest/api-quickstart"]="Pinterest API Quickstart"
@@ -47,26 +47,26 @@ jobs:
             name="${REPOS[$repo]}"
             echo "Checking $repo ($name)..."
 
-            STATUS=$(curl -s -o /dev/null -w "%{http_code}" \
+            STATUS=$(curl -sL -o /dev/null -w "%{http_code}" \
               -H "Authorization: Bearer $GH_TOKEN" \
               "https://api.github.com/repos/$repo")
 
             if [ "$STATUS" != "200" ]; then
-              ISSUES="$ISSUES\n- ❌ **$name** ($repo): HTTP $STATUS — repo may be renamed, archived, or deleted"
+              ISSUES="$ISSUES\n- ❌ **$name** ($repo): HTTP $STATUS — repo may be private or deleted"
               continue
             fi
 
-            PUSHED=$(curl -s -H "Authorization: Bearer $GH_TOKEN" \
+            PUSHED=$(curl -sL -H "Authorization: Bearer $GH_TOKEN" \
               "https://api.github.com/repos/$repo" | jq -r '.pushed_at // "unknown"')
             echo "  Last push: $PUSHED"
 
-            ARCHIVED=$(curl -s -H "Authorization: Bearer $GH_TOKEN" \
+            ARCHIVED=$(curl -sL -H "Authorization: Bearer $GH_TOKEN" \
               "https://api.github.com/repos/$repo" | jq -r '.archived')
             if [ "$ARCHIVED" = "true" ]; then
               ISSUES="$ISSUES\n- ⚠️ **$name** ($repo): Repository has been **archived**"
             fi
 
-            RELEASE=$(curl -s -H "Authorization: Bearer $GH_TOKEN" \
+            RELEASE=$(curl -sL -H "Authorization: Bearer $GH_TOKEN" \
               "https://api.github.com/repos/$repo/releases/latest" | jq -r '.tag_name // "none"')
             if [ "$RELEASE" != "none" ]; then
               echo "  Latest release: $RELEASE"
@@ -100,6 +100,11 @@ jobs:
 
             BODY="## Weekly Upstream Monitor — $(date +%Y-%m-%d)\n\nThe following issues were detected:\n$ISSUES\n\n---\n*This issue was automatically created by the upstream monitor workflow.*"
 
+            OPEN=$(gh issue list --label "upstream-monitor" --state open --limit 1 --json number -q '.[0].number // empty')
+            if [ -n "$OPEN" ]; then
+              gh issue comment "$OPEN" --body "$(echo -e "$BODY")"
+              exit 0
+            fi
             gh issue create \
               --title "🔍 Upstream Monitor: Issues detected $(date +%Y-%m-%d)" \
               --body "$(echo -e "$BODY")" \

@@ -2,6 +2,17 @@
 
 All notable changes to The Advertising Hub will be documented in this file.
 
+## [Unreleased] — 2026-12-10
+
+### Fixed
+- `core` installs. Its build settings named a backend that does not exist.
+- The weekly monitor follows renamed repos, and adds to the open issue instead of opening a new one each week.
+- The release watcher no longer tries to push to the protected `main` branch. It opens an issue when one of our repos has a new release.
+- Broken links in the platform guides, wiki pages and sidebar.
+
+### Changed
+- Google Ads API v18 → v26. Meta Marketing API v21.0 → v27.0.
+
 ## [0.1.0] — 2025-03-09
 
 ### Added

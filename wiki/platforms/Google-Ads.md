@@ -1,7 +1,7 @@
 # Google Ads
 
 **Category:** search
-**Platform Module:** [`platforms/google-ads/`](../../platforms/google-ads/)
+**Platform Module:** [`platforms/google-ads/`](https://github.com/itallstartedwithaidea/advertising-hub/tree/main/platforms/google-ads)
 
 ## Highlights
 
@@ -11,14 +11,14 @@
 
 | Resource | Link |
 |----------|------|
-| Platform Module | [`platforms/google-ads/`](../../platforms/google-ads/) |
-| PLATFORM.yaml | [`platforms/google-ads/PLATFORM.yaml`](../../platforms/google-ads/PLATFORM.yaml) |
-| Agents | [`platforms/google-ads/agents/`](../../platforms/google-ads/agents/) |
-| Patterns | [`platforms/google-ads/patterns/`](../../platforms/google-ads/patterns/) |
+| Platform Module | [`platforms/google-ads/`](https://github.com/itallstartedwithaidea/advertising-hub/tree/main/platforms/google-ads) |
+| PLATFORM.yaml | [`platforms/google-ads/PLATFORM.yaml`](https://github.com/itallstartedwithaidea/advertising-hub/blob/main/platforms/google-ads/PLATFORM.yaml) |
+| Agents | [`agents/`](https://github.com/itallstartedwithaidea/advertising-hub/tree/main/agents) |
+| Patterns | [`platforms/google-ads/patterns/`](https://github.com/itallstartedwithaidea/advertising-hub/tree/main/platforms/google-ads/patterns) |
 
 ## API Overview
 
-See [`platforms/google-ads/PLATFORM.yaml`](../../platforms/google-ads/PLATFORM.yaml) for API details including:
+See [`platforms/google-ads/PLATFORM.yaml`](https://github.com/itallstartedwithaidea/advertising-hub/blob/main/platforms/google-ads/PLATFORM.yaml) for API details including:
 - Base URL and current version
 - Authentication type and endpoints
 - Rate limits
@@ -26,11 +26,11 @@ See [`platforms/google-ads/PLATFORM.yaml`](../../platforms/google-ads/PLATFORM.y
 
 ## Agents for This Platform
 
-See [`agents/`](../../agents/) for specialists that cover this platform.
+See [`agents/`](https://github.com/itallstartedwithaidea/advertising-hub/tree/main/agents) for specialists that cover this platform.
 
 ## Patterns
 
-See [`platforms/google-ads/patterns/`](../../platforms/google-ads/patterns/) for practitioner-written guides on:
+See [`platforms/google-ads/patterns/`](https://github.com/itallstartedwithaidea/advertising-hub/tree/main/platforms/google-ads/patterns) for practitioner-written guides on:
 - Authentication setup and gotchas
 - Common API patterns
 - Platform-specific optimization strategies

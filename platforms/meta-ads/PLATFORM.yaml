@@ -5,10 +5,10 @@ status: active
 
 api:
   base_url: https://graph.facebook.com
-  current_version: v21.0
+  current_version: v27.0
   auth_type: oauth2
-  auth_url: https://www.facebook.com/v21.0/dialog/oauth
-  token_url: https://graph.facebook.com/v21.0/oauth/access_token
+  auth_url: https://www.facebook.com/v27.0/dialog/oauth
+  token_url: https://graph.facebook.com/v27.0/oauth/access_token
   scopes: ["ads_management", "ads_read", "business_management"]
   documentation: https://developers.facebook.com/docs/marketing-apis
   rate_limits:
