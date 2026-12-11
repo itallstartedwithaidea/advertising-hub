@@ -12,6 +12,8 @@ All notable changes to The Advertising Hub will be documented in this file.
 
 ### Changed
 - Google Ads API v18 → v26. Meta Marketing API v21.0 → v27.0.
+- LinkedIn API version 202401 → 202611. The old one has been shut off.
+- GitHub Actions moved to their current versions.
 
 ## [0.1.0] — 2025-03-09
 
