@@ -39,6 +39,12 @@ The Advertising Hub does three things no single platform repo does:
 
 ---
 
+## 📚 Top 1,000 PPC and Google Ads Repos
+
+[**Browse the directory**](directory/): 1,000 public repos ranked and sorted into MCP servers, AI skills, scripts, API clients, reporting, tracking and more, with stars, license and last update for each.
+
+---
+
 ## 📡 Supported Platforms
 
 | Platform | Category | MCP Server | Agents | API Docs |
