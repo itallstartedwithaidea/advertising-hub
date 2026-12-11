@@ -1,0 +1,24 @@
+# Bidding and budgets
+
+Bids, budgets and pacing. 18 of the 1,000 repos in the [directory](README.md), as of December 11, 2026.
+
+| Rank | Repo | Stars | License | Last push | What it says it does |
+|---:|---|---:|---|---|---|
+| 90 | [googleads/googleads-bidmanager-examples](https://github.com/googleads/googleads-bidmanager-examples) | 41 | Apache-2.0 | 2024-03 |  |
+| 369 | [EvanPeelle/Adviz.io](https://github.com/EvanPeelle/Adviz.io) | 16 | Not found | 2013-07 | Google Adwords Account Optimization Suite |
+| 461 | [PhucHuwu/Top_up_budget_Google_Ads](https://github.com/PhucHuwu/Top_up_budget_Google_Ads) | 11 | Not found | 2025-01 | Đọc dữ liệu trên Google Sheet thời gian thực và tự động Top up cho tài khoản Google Ads theo dữ liệu đã đọc |
+| 502 | [jeffersongoncalves/laravel-go-google-ads](https://github.com/jeffersongoncalves/laravel-go-google-ads) | 1 | MIT | 2026-12 | Google Ads REST client for Laravel for Go: GAQL search, campaign, ad group and keyword performance, pause/enable campaigns and budget updates |
+| 563 | [khorshed88/digital-marketings-](https://github.com/khorshed88/digital-marketings-) | 4 | CC0-1.0 | 2022-04 | Social media marketing, Facebook marketing, Instagram ad, Facebook ad campaign, youtube video ad, Off page SEO backlinks, blog post, link building… |
+| 611 | [facebranddigital-Darkarmadeus/copado](https://github.com/facebranddigital-Darkarmadeus/copado) | 1 | Not found | 2026-04 | Face Brand Digital analyzes the market, the competition (Bench Marking), and base on the state is defined an action plan using a Digital Marketing… |
+| 675 | [itzashwani2-a11y/google-meta-ads-campaign-analytics](https://github.com/itzashwani2-a11y/google-meta-ads-campaign-analytics) | 1 | Not found | 2026-08 | Synthetic 90-day Google Ads + Meta Ads campaign performance analysis: SQL + Python, wasted-spend diagnosis, and a quantified budget-reallocation… |
+| 677 | [rakeshkpradhan15-hub/facebook-vs-adwords-ab-test](https://github.com/rakeshkpradhan15-hub/facebook-vs-adwords-ab-test) | 1 | MIT | 2026-07 | Statistical A/B test comparing Facebook Ads vs Google AdWords performance to guide marketing budget allocation — Python, hypothesis testing, and… |
+| 688 | [peleg-jpg/israeli-paid-ads](https://github.com/peleg-jpg/israeli-paid-ads) | 1 | MIT | 2026-05 | Create and optimize paid advertising campaigns for the Israeli market across Google Ads, Meta (Facebook/Instagram), and local platforms. Use when… |
+| 707 | [Sahil262626/Digital-Marketing-Project-](https://github.com/Sahil262626/Digital-Marketing-Project-) | 1 | Not found | 2026-02 | I have Mentioned about Search Engine Optimization , Social Media Marketing , Google Ads , Meta Ads and Email campaign Etc. |
+| 730 | [vontikakis/ppc](https://github.com/vontikakis/ppc) | 7 | MIT | 2014-03 | pay per click budget optimization |
+| 736 | [google-marketing-solutions/advanced-bidding-manager](https://github.com/google-marketing-solutions/advanced-bidding-manager) | 17 | Apache-2.0 | 2026-01 |  |
+| 818 | [yair-zehavi/ad-budget-pacer](https://github.com/yair-zehavi/ad-budget-pacer) | 0 | MIT | 2026-10 | Keep a monthly Meta Ads and Google Ads budget on target by recomputing every campaign's daily budget each morning from what has actually been spent. |
+| 866 | [woo-elliot/paid-search-campaign-analysis](https://github.com/woo-elliot/paid-search-campaign-analysis) | 0 | Not found | 2026-12 | Paid search (Google Ads) analysis: CTR/CPC/CPA/ROAS by keyword & match type, anomaly detection, target-CPA bid model backtest (Python, Excel, Tableau) |
+| 886 | [TheodorosBozios/google-ads-campaign-analysis](https://github.com/TheodorosBozios/google-ads-campaign-analysis) | 0 | Not found | 2026-10 | Marketing Analytics case study: Google Ads campaign performance analysis with KPIs (CTR, CPC, ROAS), budget reallocation and 3-month optimization… |
+| 890 | [natashaarian83-sys/I-specialize-in-creating-high-converting-Facebook-and-Instagram-ad-campaigns-optimizing-ROI.](https://github.com/natashaarian83-sys/I-specialize-in-creating-high-converting-Facebook-and-Instagram-ad-campaigns-optimizing-ROI.) | 0 | Not found | 2026-10 | Specialization: Meta Ads (Facebook & Instagram), Audience Targeting, Retargeting Campaigns, ROI Optimization, Google PPC & SEO. |
+| 896 | [Prason1404/Urbanskin-Google-Ads-Project](https://github.com/Prason1404/Urbanskin-Google-Ads-Project) | 0 | Not found | 2026-10 | Built a responsive skincare website and set up a Google Ads Search campaign to simulate an end-to-end digital marketing workflow. Created landing… |
+| 903 | [Paolodsq/Bid-Optimization-Strategy-for-PPC-Campaigns](https://github.com/Paolodsq/Bid-Optimization-Strategy-for-PPC-Campaigns) | 4 | Not found | 2024-11 | Developed a classification model for PPC bid optimization, improving predictive performance by 8.5% compared to a baseline model. |

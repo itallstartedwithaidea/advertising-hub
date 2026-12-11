@@ -2,6 +2,7 @@
 - [[Home]]
 - [[Getting Started]]
 - [[Architecture Overview]]
+- [Top 1,000 PPC repos](https://github.com/itallstartedwithaidea/advertising-hub/tree/main/directory)
 
 ### 📡 Platforms
 - [[Google Ads]] ⚡ MCP Live
