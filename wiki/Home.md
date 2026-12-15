@@ -5,6 +5,7 @@ Welcome to the documentation for **The Advertising Hub** — 14 advertising plat
 ## Quick Links
 
 - [[Getting Started]] — Install agents, connect tools, start using the hub
+- [Top 1,000 PPC repos](https://github.com/itallstartedwithaidea/advertising-hub/tree/main/directory) — Ranked and sorted by type
 - [[Platform Index]] — All 14 platforms with API docs, agents, and patterns
 - [[Agent Guide]] — 25+ specialized agents for advertising automation
 - [[MCP Development Guide]] — Build MCP servers for any advertising platform

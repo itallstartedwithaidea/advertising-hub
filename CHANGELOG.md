@@ -2,7 +2,10 @@
 
 All notable changes to The Advertising Hub will be documented in this file.
 
-## [Unreleased] — 2026-12-10
+## [Unreleased] — 2026-12-11
+
+### Added
+- `directory/`: the top 1,000 PPC and Google Ads repos on GitHub, ranked and sorted by type, with the method and the limits explained.
 
 ### Fixed
 - `core` installs. Its build settings named a backend that does not exist.
