@@ -109,7 +109,7 @@ def main():
         return
 
     total_waste = sum(r["cost"] for r in results)
-    print(f"Found {len(results)} search terms with ${total_waste:,.2f} total wasted spend")
+    print(f"Found {len(results)} search terms with {total_waste:,.2f} total wasted spend (account currency)")
 
     with open(args.output, "w", newline="") as f:
         writer = csv.DictWriter(f, fieldnames=results[0].keys())
@@ -119,7 +119,7 @@ def main():
     print(f"Saved to {args.output}")
     print(f"\nTop 10 wasted terms:")
     for r in results[:10]:
-        print(f"  ${r['cost']:>8.2f}  {r['clicks']:>4} clicks  {r['search_term']}")
+        print(f"  {r['cost']:>9.2f}  {r['clicks']:>4} clicks  {r['search_term']}")
 
 
 if __name__ == "__main__":

@@ -60,6 +60,7 @@ def quality_score_report(client, customer_id: str):
     total_cost = sum(b["cost"] for b in buckets.values())
 
     print("Quality Score Distribution (Last 30 Days)")
+    print("Amounts are in the account currency.")
     print(f"{'QS':>4} {'Keywords':>10} {'Cost':>12} {'% Spend':>10} {'Clicks':>10} {'Conv':>8}")
     print("-" * 60)
 
@@ -70,12 +71,12 @@ def quality_score_report(client, customer_id: str):
         if qs >= 7:
             high_qs_spend += b["cost"]
         label = f"{qs}" if qs > 0 else "N/A"
-        print(f"{label:>4} {b['keywords']:>10} ${b['cost']:>10.2f} {pct:>9.1f}% {b['clicks']:>10} {b['conversions']:>7.1f}")
+        print(f"{label:>4} {b['keywords']:>10} {b['cost']:>11.2f} {pct:>9.1f}% {b['clicks']:>10} {b['conversions']:>7.1f}")
 
     if buckets[0]["keywords"] > 0:
         b = buckets[0]
         pct = b["cost"] / total_cost * 100 if total_cost > 0 else 0
-        print(f"{'N/A':>4} {b['keywords']:>10} ${b['cost']:>10.2f} {pct:>9.1f}% {b['clicks']:>10} {b['conversions']:>7.1f}")
+        print(f"{'N/A':>4} {b['keywords']:>10} {b['cost']:>11.2f} {pct:>9.1f}% {b['clicks']:>10} {b['conversions']:>7.1f}")
 
     print("-" * 60)
     high_pct = high_qs_spend / total_cost * 100 if total_cost > 0 else 0
