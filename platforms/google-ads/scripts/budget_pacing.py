@@ -59,6 +59,7 @@ def check_pacing(client, customer_id: str):
         campaigns[name]["mtd_spend"] += row.metrics.cost_micros / 1_000_000
 
     print(f"Budget Pacing Report — {today.strftime('%B %d, %Y')} (Day {day_of_month})")
+    print("Amounts are in the account currency.")
     print(f"{'Campaign':<45} {'Budget':>10} {'MTD Spend':>12} {'Pace':>8} {'Status':>10}")
     print("-" * 90)
 
@@ -74,7 +75,7 @@ def check_pacing(client, customer_id: str):
         else:
             status = "ON PACE"
 
-        print(f"{name:<45} ${data['daily_budget']:>8.2f} ${data['mtd_spend']:>10.2f} {pace:>7.0%} {status:>10}")
+        print(f"{name:<45} {data['daily_budget']:>9.2f} {data['mtd_spend']:>11.2f} {pace:>7.0%} {status:>10}")
 
 
 def main():
