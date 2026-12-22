@@ -12,7 +12,7 @@
 [![MCP Servers](https://img.shields.io/badge/MCP_Servers-Registry-green)]()
 [![Google Ads MCP](https://img.shields.io/badge/MCP-google--ads--mcp-green)](https://github.com/itallstartedwithaidea/google-ads-mcp)
 
-**Connected Properties:** [itallstartedwithaidea.com](https://www.itallstartedwithaidea.com) · [googleadsagent.ai](https://googleadsagent.ai)
+**Connected Properties:** [itallstartedwithaidea.com](https://www.itallstartedwithaidea.com) · [ahmeego.com](https://ahmeego.com)
 
 **Keywords:** Google Ads API, Meta Ads API, Microsoft Ads, Amazon Ads, LinkedIn Ads, MCP servers, Model Context Protocol, AI advertising agents, PPC automation, campaign management, GAQL, digital marketing AI, programmatic advertising, ad creative validation, cross-platform reporting, paid media tools, performance marketing, Google Ads scripts, Gemini CLI, Claude Code
 
@@ -71,7 +71,7 @@ The Advertising Hub does three things no single platform repo does:
 
 ### Paid Media Division (Battle-Tested)
 
-From [The Agency Enhanced](https://github.com/itallstartedwithaidea/agency-agents) — 7 agents with production tooling from [googleadsagent.ai](https://googleadsagent.ai):
+From [The Agency Enhanced](https://github.com/itallstartedwithaidea/agency-agents) — 7 agents with production tooling from [ahmeego.com](https://ahmeego.com):
 
 | Agent | Specialty | Platforms |
 |-------|-----------|-----------|
@@ -155,7 +155,7 @@ Tools built and deployed from this ecosystem:
 | [google-ads-gemini-extension](https://github.com/itallstartedwithaidea/google-ads-gemini-extension) | Gemini CLI extension for Google Ads | ✅ Live |
 | [gemini-cli-googleadsagent](https://github.com/itallstartedwithaidea/gemini-cli-googleadsagent) | Gemini CLI fork with Google Ads commands & agent skills | ✅ Live |
 | [creative-asset-validator](https://github.com/itallstartedwithaidea/creative-asset-validator) | Multi-platform creative validation | ✅ Live |
-| [googleadsagent.ai](https://googleadsagent.ai) | Production multi-agent system (Simba, Nemo, Elsa, Baymax, Buddy) | ✅ Live |
+| [ahmeego.com](https://ahmeego.com) | Production multi-agent system (Simba, Nemo, Elsa, Baymax, Buddy) | ✅ Live |
 
 ---
 
@@ -257,6 +257,18 @@ advertising-hub/
 
 ---
 
+## Use Buddy without any setup
+
+**[Buddy by Ahmeego](https://ahmeego.com)** is our hosted Google Ads agent. Nothing to install and no API keys:
+
+- **Inside Claude, Cursor or Gemini CLI:** add the connector `https://mcp.ahmeego.com/mcp` and sign in with Google ([setup guide](https://ahmeego.com/docs/mcp/))
+- **On the web:** [ahmeego.com](https://ahmeego.com)
+- **On your phone:** [iPhone and Android](https://ahmeego.com/apps/)
+
+Buddy reads Google Ads, Analytics and Search Console, and shows you every change before it is made.
+
+---
+
 ## 🤝 Contributing
 
 We welcome contributions! The most impactful ways to help:
@@ -278,7 +290,7 @@ MIT License — Use freely, commercially or personally.
 
 ## 🙏 Credits
 
-**Built by [John Williams](https://github.com/itallstartedwithaidea)** — Senior Paid Media Specialist at [Seer Interactive](https://www.seerinteractive.com/) with 15+ years managing enterprise ad spend across Google, Meta, Microsoft, and Amazon. Builder of [googleadsagent.ai](https://googleadsagent.ai). Speaker at [Hero Conf](https://www.heroconf.com/) on AI applications in advertising.
+**Built by [John Williams](https://github.com/itallstartedwithaidea)** — previously Senior Paid Media Specialist at [Seer Interactive](https://www.seerinteractive.com/) with 15+ years managing enterprise ad spend across Google, Meta, Microsoft, and Amazon. Builder of [ahmeego.com](https://ahmeego.com). Speaker at [Hero Conf](https://www.heroconf.com/) on AI applications in advertising.
 
 **Agent Foundation:** [The Agency](https://github.com/msitarzewski/agency-agents) by [Michael Sitarzewski](https://github.com/msitarzewski) — MIT Licensed.
 
@@ -290,6 +302,6 @@ MIT License — Use freely, commercially or personally.
 
 [⭐ Star this repo](https://github.com/itallstartedwithaidea/advertising-hub) · [🍴 Fork it](https://github.com/itallstartedwithaidea/advertising-hub/fork) · [🐛 Report an issue](https://github.com/itallstartedwithaidea/advertising-hub/issues)
 
-[itallstartedwithaidea.com](https://www.itallstartedwithaidea.com) · [googleadsagent.ai](https://googleadsagent.ai)
+[itallstartedwithaidea.com](https://www.itallstartedwithaidea.com) · [ahmeego.com](https://ahmeego.com)
 
 </div>
